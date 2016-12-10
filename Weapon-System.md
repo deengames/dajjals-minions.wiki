@@ -40,6 +40,6 @@
 ## Jihad Sword (ultimate weapon) 
 - swing to unleash cones of "noor" killing all enemies in front of you. (thoughts?)
 
-## Inventory
+# Inventory
 - Can only carry 2 weapon at a time
 - Infinite ammo for all weapon types
