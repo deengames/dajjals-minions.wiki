@@ -6,17 +6,20 @@
 - Slow rate of fire
 - Fast reload
 
-## Sub-machine Gun 
+## Sub-machine Gun
+- 25 Rounds 
 - Small burst ammo gun
 - Medium rate of fire
 - Fast reload
 
-## Assault Rifle 
+## Assault Rifle
+- 40 Rounds 
 - Fully automatic
 - Fast rate of fire
 - Medium reload
 
-## Shotgun 
+## Shotgun
+- 12 Rounds 
 - Multi bullet spread
 - Medium rate of fire
 - Slow reload
