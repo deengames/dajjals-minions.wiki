@@ -1,3 +1,7 @@
 # Story
 
 It's the near future. Imprisoned for your faith, the Dajjal throws you into an arena full of robots (or something) to fight to the death. Possibly with waves and bosses. He's the final boss... but even if you defeat him, he doesn't die.
+
+# Details
+
+Muslims are being captured by Dajjal and forced to fight through an arena for his entertainment. The Muslim must fight his way through hordes of enemies and will get a chance to battle Dajjal in the end. Throughout the game the character can pick up Islamic power-ups to advance quicker as well as "Imaan" boosts to keep his faith from shaking. The character is able to knock him unconscious (but not kill him) and is able to make his "escape" through the two doors behind Dajjal. 1 door shows a river of water while the other door a river of fire. Depending on the level of "Imaan" boosts that the character has picked up he/she is will choose the door that they think will save him. If the Imaan level is low they will jump through the water door and realize its actually a river of fire and die. If the Imaan level is high the character will know that the doors are ment to trick you and will jump through the door of fire and finding that its the river of water and able to escape. Dajjal wakes up (mad or happy depending on the door the Muslim jumped through) grabs another Muslim from his jail and the game starts again.
