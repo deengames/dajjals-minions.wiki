@@ -1,6 +1,6 @@
 # Weapons
 
-## Pistol (starter gun) - 
+## Pistol (starter gun)
 - 15 Rounds
 - Single bullet per click
 - Slow rate of fire
