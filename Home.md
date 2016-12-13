@@ -1,3 +1,3 @@
-[[Story and Backstory]]
-[[Power ups & Imaan Boosts]]
-[[Weapon System]]
+- [[Story and Backstory]]
+- [[Power ups & Imaan Boosts]]
+- [[Weapon System]]
