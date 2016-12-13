@@ -37,7 +37,7 @@
 - Medium reload
 - Very fast rate of fire
 
-## Jihad Sword (ultimate weapon) 
+## Eman Sword (ultimate weapon) 
 - swing to unleash cones of "noor" killing all enemies in front of you. (thoughts?)
 
 # Inventory
