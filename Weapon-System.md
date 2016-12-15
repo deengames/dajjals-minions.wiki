@@ -6,13 +6,13 @@
 - Slow rate of fire
 - Fast reload
 
-## Sub-machine Gun
+## Sub-machine Gun (nice-to-have)
 - 25 Rounds 
 - Small burst ammo gun
 - Medium rate of fire
 - Fast reload
 
-## Assault Rifle
+## Assault Rifle (nice-to-have)
 - 40 Rounds 
 - Fully automatic
 - Fast rate of fire
@@ -37,9 +37,10 @@
 - Medium reload
 - Very fast rate of fire
 
-## Eman Sword (ultimate weapon) 
+## Eman Sword (ultimate weapon) (no)
 - swing to unleash cones of "noor" killing all enemies in front of you. (thoughts?)
 
 # Inventory
-- Can only carry 2 weapon at a time
+- Can only carry one weapon at a time
 - Infinite ammo for all weapon types
+- Can carry two weapons and switch between them (nice-to-have)
